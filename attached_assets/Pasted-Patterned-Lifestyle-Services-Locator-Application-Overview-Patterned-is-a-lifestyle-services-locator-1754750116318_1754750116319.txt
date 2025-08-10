@@ -1,0 +1,180 @@
+Patterned: Lifestyle Services Locator
+Application
+Overview
+Patterned is a lifestyle services locator app that connects clients with professional beauty,
+grooming, wellness, and self-care service providers in their area. The app is designed to simplify
+the process of discovering, evaluating, and booking services, while offering a reliable and
+transparent experience. Patterned empowers professionals to grow their businesses,
+streamline appointment management, and showcase their skills to a broader audience.
+Target Audience
+1. Clients:
+○
+Individuals seeking a variety of lifestyle services, including hairstyling, barbering,
+skincare, nails, wellness treatments, and more.
+○
+Clients looking for convenience, trust, and access to local, high-quality service
+providers.
+2. Service Providers:
+○
+Professionals offering beauty, grooming, wellness, and self-care services,
+including hairstylists, barbers, makeup artists, nail technicians, estheticians,
+massage therapists, and wellness coaches.
+○
+Freelancers, salons, and small businesses looking to expand their client base
+and manage appointments effectively.
+Key Features
+1. Interactive Map for Service Discovery
+●
+●
+●
+Clients can use an interactive map to locate service providers nearby.
+Each provider is marked with a pin on the map that clients can click on to view more
+details.
+Filter Options: Clients can filter providers based on:
+○
+Service Type (e.g., hairstyling, barbering, skincare, etc.).
+○
+Ratings (clients can search for highly-rated professionals).
+○
+Distance (showing the nearest providers based on the user’s location).
+○
+Price Range (if applicable).
+2. Personalized Provider Profiles
+●
+Each service provider can create a detailed profile that includes:
+○
+Business Bio: A description of the provider's services, expertise, and unique
+selling points.
+○
+Gallery: Photos showcasing the provider’s work (e.g., before and after shots,
+portfolio of past projects).
+○
+Availability: Service hours, appointment slots, and real-time availability for easy
+booking.
+○
+Contact Options: In-app messaging to directly communicate with clients or links
+to external contact methods like email or phone.
+○
+Services Offered: List of all services the provider offers with prices and brief
+descriptions.
+3. Real-Time Booking System
+●
+●
+●
+●
+Clients can directly book appointments through the app.
+Availability Sync: Service providers’ calendars are synced to ensure real-time updates,
+eliminating double-bookings.
+Instant Confirmation: Clients receive immediate booking confirmations upon successful
+appointment scheduling.
+Appointment Reminders: Clients and providers are notified before the appointment
+time to reduce no-shows.
+4. Payment Integration
+●
+●
+●
+Secure Transactions: Payments for services can be made directly through the app.
+Payment Methods: Clients can pay using credit/debit cards or integrated mobile wallets.
+Automatic Billing: After the service is completed, clients are automatically billed based
+on the appointment and service pricing.
+5. Reliability Score System
+●
+Patterned introduces a reliability scoring system for both clients and service providers to
+ensure accountability and trust.
+○
+For Clients:
+■ Clients earn points for showing up on time for appointments and engaging
+in positive interactions.
+■ Point Deductions: Points are subtracted for missed appointments
+(no-shows) or late cancellations (e.g., within 24 hours of the
+appointment).
+■ Annual Reset: Clients' reliability scores reset annually to ensure fairness
+and promote better behavior over time.
+■ Clients are notified via the app when their scores change, and they can
+track their reliability in their profile.
+○
+For Service Providers:
+■ Service providers are scored based on factors like client reviews, timely
+responses, and how often they fulfill scheduled appointments.
+■ Permanent Score: Service providers’ scores do not reset; they
+accumulate over time based on their overall performance.
+■ Service providers can track their scores through their profiles and are
+notified when their scores change.
+■ Client Feedback: Clients can provide reviews and ratings that impact the
+provider’s score.
+6. Diverse Service Offerings
+●
+Patterned covers a broad range of lifestyle services, making it inclusive of all personal
+care needs. This includes:
+○
+Hairstyling and Barbering: Cuts, styling, coloring, and grooming services for all
+genders.
+○
+Skincare Treatments: Facials, acne treatments, anti-aging, and personalized
+skincare services.
+○
+Wellness Services: Massages, aromatherapy, body sculpting, and other
+therapeutic treatments.
+○
+Nail Care: Manicures, pedicures, nail art, and extensions.
+○
+Makeup Services: Special event makeup, bridal makeup, and professional
+makeup consultations.
+○
+Other Specialized Services: Beard grooming, threading, waxing, lash
+extensions, and more.
+7. In-App Messaging
+●
+Direct Communication: Clients and providers can chat within the app to discuss
+appointment details, ask questions, or provide special requests before the service.
+●
+Message Notifications: Users receive alerts for new messages to ensure quick
+responses and efficient communication.
+8. Notifications and Updates
+●
+Booking Alerts: Notifications for booking confirmations, cancellations, or changes to
+●
+●
+●
+appointments.
+Reliability Score Notifications: Alerts when a client’s or provider’s reliability score
+changes.
+Service Provider Updates: Providers receive notifications when a new booking is made
+or a cancellation occurs.
+Push Notifications: Clients can opt-in to receive notifications about new services,
+promotions, or nearby providers based on their preferences.
+Additional Features
+1. Service Reviews & Ratings:
+○
+After the service is completed, clients can rate the provider on various aspects
+such as professionalism, quality, and timeliness.
+○
+Reviews help build trust within the community and are factored into the provider’s
+reliability score.
+2. Favorites:
+○
+Clients can mark their favorite service providers, making it easy to book with
+them again in the future.
+3. Special Offers & Discounts:
+○
+Providers can offer promotions or discounts directly through the app, incentivizing
+clients to book with them.
+4. Loyalty Program:
+○
+Clients can earn points or rewards for repeat bookings, which can be redeemed
+for discounts or free services.
+How Patterned Stands Out
+●
+●
+●
+Inclusive Services: From beauty and grooming to wellness treatments, Patterned
+covers a wide range of lifestyle needs, appealing to individuals of all genders.
+Transparency and Accountability: The reliability score system ensures that clients and
+providers maintain professionalism and accountability.
+Easy-to-Use Interface: Simple navigation with map-based discovery and a seamless
+booking process.
+●
+Growth Opportunities for Professionals: Service providers can showcase their
+services, manage appointments, and grow their client base with ease.
+Patterned offers a unique, reliable, and user-friendly platform that bridges the gap between
+clients and service providers in the lifestyle sector, transfo

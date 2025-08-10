@@ -1,0 +1,179 @@
+Patterned Admin Management Dashboard (Updated)
+1. Overview (Main Analytics Dashboard)
+High-level performance insights with time filters (Today / Week / Month / Year).
+
+KPIs:
+
+Total Active Users (Clients + Providers)
+
+New Signups (Clients vs Providers)
+
+Total Bookings & Completed Appointments
+
+Revenue Generated (Total & by Category)
+
+Average Provider Rating
+
+Top Service Categories by Bookings
+
+No-Show Rate
+
+Quick Charts:
+
+Bookings Over Time (line chart)
+
+Revenue by Service Category (bar chart)
+
+Top 10 Providers by Rating (leaderboard)
+
+Top 10 Locations by Activity (heatmap)
+
+2. User Management
+Monitor and manage all platform users.
+
+Clients Table:
+
+Name, Email, Location
+
+Number of Completed Bookings
+
+Average Review Rating Given
+
+Last Active Date
+
+Status (Active / Suspended)
+
+Actions: View Profile, Send Warning, Suspend
+
+Providers Table:
+
+Name / Business Name
+
+Services Offered
+
+Average Rating (from client reviews)
+
+Total Bookings
+
+Revenue Generated
+
+Last Active Date
+
+Status (Active / Suspended / Pending Verification)
+
+Detailed User Profile View:
+
+Booking History
+
+Payment History
+
+Reviews Written (clients) or Received (providers)
+
+Ratings Breakdown (graph)
+
+3. Service & Booking Management
+Track and manage service transactions.
+
+Features:
+
+Live Booking Feed (real-time)
+
+Filters: Date Range, Status (Upcoming, Completed, Canceled, No-Show), Service Category, Provider, Location
+
+Booking Details:
+
+Client & Provider Info
+
+Service Booked
+
+Price
+
+Date & Time
+
+Status
+
+Client Review (if completed)
+
+Bulk Actions: Refunds, Cancel/Reschedule, Send Notifications
+
+4. Ratings & Reviews Management
+Centralized hub to manage feedback.
+
+Recent Reviews Feed
+
+Filters: Service Category, Date, Star Rating (1–5), Provider
+
+Flagged Reviews (auto-flag if contains profanity or reports)
+
+Rating Trends:
+
+Average Rating Over Time
+
+Rating Distribution (Pie chart: % of 5★, 4★, etc.)
+
+Actions: Approve, Remove (if violates terms), Contact User
+
+5. Revenue & Payment Analytics
+Financial tracking and transparency.
+
+Revenue Overview:
+
+Total Revenue (by time range)
+
+Revenue by Service Category
+
+Top Earning Providers
+
+Average Service Price
+
+Transaction Log:
+
+Payment ID, Date, Amount
+
+Service Booked
+
+Payment Method
+
+Status (Successful, Failed, Refunded)
+
+Payout Management:
+
+Pending payouts to providers
+
+Payout history
+
+Trigger manual payouts
+
+6. Marketing & Promotions
+Create/manage promotions, discounts, loyalty rewards
+
+Track promotion performance
+
+Send targeted push notifications
+
+Measure campaign conversion rates
+
+7. Reports & Data Export
+Download CSV/PDF for:
+
+Monthly Activity
+
+Revenue Statements
+
+User Growth
+
+Ratings & Reviews Summary
+
+Automated email reports for stakeholders
+
+8. Admin Tools
+Manage Service Categories
+
+Adjust Pricing Guidelines
+
+Edit Terms & Policies
+
+User Support: View/respond to support tickets
+
+System Monitoring: API uptime, error logs, performance
+
