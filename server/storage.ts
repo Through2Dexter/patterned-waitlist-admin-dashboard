@@ -12,7 +12,9 @@ import {
   type Payment,
   type InsertPayment,
   type Promotion,
-  type InsertPromotion
+  type InsertPromotion,
+  type Waitlister,
+  type InsertWaitlister
 } from "@shared/schema";
 import { randomUUID } from "crypto";
 
@@ -57,6 +59,11 @@ export interface IStorage {
   createPromotion(promotion: InsertPromotion): Promise<Promotion>;
   updatePromotion(id: string, promotion: Partial<InsertPromotion>): Promise<Promotion | undefined>;
 
+  // Waitlisters
+  getWaitlisters(): Promise<Waitlister[]>;
+  getWaitlister(id: string): Promise<Waitlister | undefined>;
+  createWaitlister(waitlister: InsertWaitlister): Promise<Waitlister>;
+
   // Analytics
   getDashboardStats(): Promise<{
     totalUsers: number;
@@ -65,6 +72,7 @@ export interface IStorage {
     totalRevenue: number;
     averageRating: number;
     noShowRate: number;
+    totalWaitlisters: number;
   }>;
 }
 
@@ -76,6 +84,7 @@ export class MemStorage implements IStorage {
   private reviews: Map<string, Review>;
   private payments: Map<string, Payment>;
   private promotions: Map<string, Promotion>;
+  private waitlisters: Map<string, Waitlister>;
 
   constructor() {
     this.users = new Map();
@@ -85,6 +94,7 @@ export class MemStorage implements IStorage {
     this.reviews = new Map();
     this.payments = new Map();
     this.promotions = new Map();
+    this.waitlisters = new Map();
 
     // Initialize with some sample data
     this.initializeSampleData();
@@ -149,6 +159,57 @@ export class MemStorage implements IStorage {
 
     sampleClients.forEach(client => this.clients.set(client.id, client));
     sampleProviders.forEach(provider => this.providers.set(provider.id, provider));
+
+    // Sample waitlisters
+    const sampleWaitlisters: Waitlister[] = [
+      {
+        id: randomUUID(),
+        email: "alex.johnson@email.com",
+        name: "Alex Johnson",
+        location: "London",
+        interestedServices: ["Hair Styling", "Makeup"],
+        source: "website",
+        createdAt: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000), // 2 days ago
+      },
+      {
+        id: randomUUID(),
+        email: "james.smith@email.com",
+        name: "James Smith",
+        location: "Manchester",
+        interestedServices: ["Barbering", "Beard Grooming"],
+        source: "social_media",
+        createdAt: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000), // 1 day ago
+      },
+      {
+        id: randomUUID(),
+        email: "sophie.williams@email.com",
+        name: "Sophie Williams",
+        location: "Birmingham",
+        interestedServices: ["Nail Art", "Massage"],
+        source: "website",
+        createdAt: new Date(Date.now() - 3 * 60 * 60 * 1000), // 3 hours ago
+      },
+      {
+        id: randomUUID(),
+        email: "david.brown@email.com",
+        name: "David Brown",
+        location: "Liverpool",
+        interestedServices: ["Wellness", "Fitness Training"],
+        source: "referral",
+        createdAt: new Date(Date.now() - 30 * 60 * 1000), // 30 minutes ago
+      },
+      {
+        id: randomUUID(),
+        email: "olivia.davis@email.com",
+        name: "Olivia Davis",
+        location: "Leeds",
+        interestedServices: ["Skincare", "Esthetics"],
+        source: "website",
+        createdAt: new Date(), // Just now
+      },
+    ];
+
+    sampleWaitlisters.forEach(waitlister => this.waitlisters.set(waitlister.id, waitlister));
   }
 
   // User methods
@@ -336,6 +397,27 @@ export class MemStorage implements IStorage {
     return updatedPromotion;
   }
 
+  // Waitlisters
+  async getWaitlisters() {
+    return Array.from(this.waitlisters.values());
+  }
+
+  async getWaitlister(id: string) {
+    return this.waitlisters.get(id);
+  }
+
+  async createWaitlister(waitlister: InsertWaitlister) {
+    const id = this.generateId();
+    const newWaitlister: Waitlister = {
+      id,
+      ...waitlister,
+      createdAt: new Date(),
+    };
+    
+    this.waitlisters.set(id, newWaitlister);
+    return newWaitlister;
+  }
+
   // Analytics
   async getDashboardStats() {
     const clients = await this.getClients();
@@ -343,6 +425,7 @@ export class MemStorage implements IStorage {
     const bookings = await this.getBookings();
     const payments = await this.getPayments();
     const reviews = await this.getReviews();
+    const waitlisters = await this.getWaitlisters();
 
     const totalUsers = clients.length + providers.length;
     const newSignups = clients.filter(c => 
@@ -359,6 +442,7 @@ export class MemStorage implements IStorage {
     const noShowRate = bookings.length > 0 
       ? (bookings.filter(b => b.status === "no_show").length / bookings.length) * 100 
       : 0;
+    const totalWaitlisters = waitlisters.length;
 
     return {
       totalUsers,
@@ -367,6 +451,7 @@ export class MemStorage implements IStorage {
       totalRevenue,
       averageRating,
       noShowRate,
+      totalWaitlisters,
     };
   }
 }

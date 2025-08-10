@@ -78,6 +78,16 @@ export const promotions = pgTable("promotions", {
   createdAt: timestamp("created_at").defaultNow(),
 });
 
+export const waitlisters = pgTable("waitlisters", {
+  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
+  email: text("email").notNull().unique(),
+  name: text("name"),
+  location: text("location"),
+  interestedServices: jsonb("interested_services").$type<string[]>().default([]),
+  source: text("source").default("website"),
+  createdAt: timestamp("created_at").defaultNow(),
+});
+
 // Insert schemas
 export const insertUserSchema = createInsertSchema(users).pick({
   username: true,
@@ -114,6 +124,11 @@ export const insertPromotionSchema = createInsertSchema(promotions).omit({
   createdAt: true,
 });
 
+export const insertWaitlisterSchema = createInsertSchema(waitlisters).omit({
+  id: true,
+  createdAt: true,
+});
+
 // Types
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
@@ -135,3 +150,6 @@ export type Payment = typeof payments.$inferSelect;
 
 export type InsertPromotion = z.infer<typeof insertPromotionSchema>;
 export type Promotion = typeof promotions.$inferSelect;
+
+export type InsertWaitlister = z.infer<typeof insertWaitlisterSchema>;
+export type Waitlister = typeof waitlisters.$inferSelect;

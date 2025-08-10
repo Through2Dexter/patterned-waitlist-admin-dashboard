@@ -8,7 +8,7 @@ import RecentActivity from "@/components/dashboard/recent-activity";
 import QuickActions from "@/components/dashboard/quick-actions";
 import SystemStatus from "@/components/dashboard/system-status";
 import { Button } from "@/components/ui/button";
-import { Users, UserPlus, Calendar, DollarSign } from "lucide-react";
+import { Users, UserPlus, Calendar, DollarSign, Mail } from "lucide-react";
 
 const timeFilters = ["Today", "Week", "Month", "Year"];
 
@@ -44,7 +44,7 @@ export default function Dashboard() {
       </div>
 
       {/* KPI Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-8">
         <KPICard
           title="Total Active Users"
           value={stats?.totalUsers?.toLocaleString() || "0"}
@@ -72,6 +72,13 @@ export default function Dashboard() {
           change="+22.1% this month"
           isPositive={true}
           icon={DollarSign}
+        />
+        <KPICard
+          title="Total Waitlisters"
+          value={stats?.totalWaitlisters?.toLocaleString() || "0"}
+          change="+5 this week"
+          isPositive={true}
+          icon={Mail}
         />
       </div>
 

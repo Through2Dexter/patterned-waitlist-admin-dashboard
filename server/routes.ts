@@ -7,7 +7,8 @@ import {
   insertBookingSchema, 
   insertReviewSchema,
   insertPaymentSchema,
-  insertPromotionSchema
+  insertPromotionSchema,
+  insertWaitlisterSchema
 } from "@shared/schema";
 
 export async function registerRoutes(app: Express): Promise<Server> {
@@ -188,6 +189,26 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.status(201).json(promotion);
     } catch (error) {
       res.status(400).json({ message: "Invalid promotion data" });
+    }
+  });
+
+  // Waitlisters
+  app.get("/api/waitlisters", async (req, res) => {
+    try {
+      const waitlisters = await storage.getWaitlisters();
+      res.json(waitlisters);
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch waitlisters" });
+    }
+  });
+
+  app.post("/api/waitlisters", async (req, res) => {
+    try {
+      const validatedData = insertWaitlisterSchema.parse(req.body);
+      const waitlister = await storage.createWaitlister(validatedData);
+      res.status(201).json(waitlister);
+    } catch (error) {
+      res.status(400).json({ message: "Invalid waitlister data" });
     }
   });
 
