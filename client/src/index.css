@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --primary: hsl(21, 94%, 90%);
+  --primary-foreground: hsl(339, 20%, 20%);
+  --secondary: hsl(339, 20%, 20%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --ring: hsl(21, 94%, 90%);
+  --chart-1: hsl(21, 94%, 90%);
+  --chart-2: hsl(21, 94%, 80%);
+  --chart-3: hsl(339, 20%, 20%);
+  --chart-4: hsl(339, 20%, 30%);
+  --chart-5: hsl(60, 4.8%, 95.9%);
+  --sidebar: hsl(0, 0%, 100%);
+  --sidebar-foreground: hsl(339, 20%, 20%);
+  --sidebar-primary: hsl(21, 94%, 90%);
+  --sidebar-primary-foreground: hsl(339, 20%, 20%);
+  --sidebar-accent: hsl(60, 4.8%, 95.9%);
+  --sidebar-accent-foreground: hsl(339, 20%, 20%);
+  --sidebar-border: hsl(20, 5.9%, 90%);
+  --sidebar-ring: hsl(21, 94%, 90%);
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(20, 14.3%, 4.1%);
+  --foreground: hsl(60, 9.1%, 97.8%);
+  --card: hsl(20, 14.3%, 4.1%);
+  --card-foreground: hsl(60, 9.1%, 97.8%);
+  --popover: hsl(20, 14.3%, 4.1%);
+  --popover-foreground: hsl(60, 9.1%, 97.8%);
+  --primary: hsl(21, 94%, 90%);
+  --primary-foreground: hsl(339, 20%, 20%);
+  --secondary: hsl(339, 20%, 20%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(12, 6.5%, 15.1%);
+  --muted-foreground: hsl(24, 5.4%, 63.9%);
+  --accent: hsl(12, 6.5%, 15.1%);
+  --accent-foreground: hsl(60, 9.1%, 97.8%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --border: hsl(12, 6.5%, 15.1%);
+  --input: hsl(12, 6.5%, 15.1%);
+  --ring: hsl(21, 94%, 90%);
+  --chart-1: hsl(21, 94%, 90%);
+  --chart-2: hsl(21, 94%, 80%);
+  --chart-3: hsl(339, 20%, 20%);
+  --chart-4: hsl(339, 20%, 30%);
+  --chart-5: hsl(60, 4.8%, 95.9%);
+  --sidebar: hsl(20, 14.3%, 4.1%);
+  --sidebar-foreground: hsl(60, 9.1%, 97.8%);
+  --sidebar-primary: hsl(21, 94%, 90%);
+  --sidebar-primary-foreground: hsl(339, 20%, 20%);
+  --sidebar-accent: hsl(12, 6.5%, 15.1%);
+  --sidebar-accent-foreground: hsl(60, 9.1%, 97.8%);
+  --sidebar-border: hsl(12, 6.5%, 15.1%);
+  --sidebar-ring: hsl(21, 94%, 90%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Brand color utilities */
+.bg-brand-primary {
+  background-color: #fddbd0;
+}
+
+.bg-brand-secondary {
+  background-color: #442c2e;
+}
+
+.text-brand-primary {
+  color: #fddbd0;
+}
+
+.text-brand-secondary {
+  color: #442c2e;
+}
+
+.border-brand-primary {
+  border-color: #fddbd0;
+}
+
+.border-brand-secondary {
+  border-color: #442c2e;
+}
+
+/* Hover states */
+.hover\:bg-brand-primary:hover {
+  background-color: #fddbd0;
+}
+
+.hover\:bg-brand-secondary:hover {
+  background-color: #442c2e;
+}
+
+.hover\:text-brand-primary:hover {
+  color: #fddbd0;
+}
+
+.hover\:text-brand-secondary:hover {
+  color: #442c2e;
+}
