@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patterned - Lifestyle Services Locator | Join the Waitlist</title>
+    <meta name="description" content="Discover and book lifestyle services near you. Join the waitlist for Patterned - the app connecting clients with beauty, grooming, and wellness professionals.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/outline/index.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'brand-peach': '#fddbd0',
+                    'brand-burgundy': '#442c2e',
+                    'brand-peach-light': '#fef2ee',
+                    'brand-peach-dark': '#fcb8a0',
+                    'brand-burgundy-light': '#5d3b3e',
+                },
+                fontFamily: {
+                    'inter': ['Inter', 'sans-serif'],
+                },
+                backgroundImage: {
+                    'gradient-brand': 'linear-gradient(135deg, #fddbd0 0%, #442c2e 100%)',
+                    'gradient-peach': 'linear-gradient(135deg, #fef2ee 0%, #fddbd0 100%)',
+                }
+            }
+        }
+    };
+    </script>
+    
+    <style>
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(253, 219, 208, 0.1);
+            border: 1px solid rgba(253, 219, 208, 0.2);
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-effect">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-gradient-brand rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">P</span>
+                    </div>
+                    <span class="text-2xl font-bold text-brand-burgundy">Patterned</span>
+                </div>
+                <button class="bg-brand-burgundy text-white px-6 py-2 rounded-full hover:bg-brand-burgundy-light transition-colors duration-300">
+                    Join Waitlist
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-peach min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-5xl lg:text-7xl font-bold text-brand-burgundy mb-6 leading-tight">
+                        Discover Your Perfect
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-peach-dark to-brand-burgundy">
+                            Lifestyle Services
+                        </span>
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 max-w-2xl">
+                        Connect with trusted beauty, grooming, and wellness professionals in your area. 
+                        Book appointments with confidence using our reliability-based platform.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <button id="heroJoinBtn" class="bg-brand-burgundy text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-brand-burgundy-light transform hover:scale-105 transition-all duration-300 shadow-lg">
+                            Join Early Access
+                        </button>
+                        <button class="border-2 border-brand-burgundy text-brand-burgundy px-8 py-4 rounded-full text-lg font-semibold hover:bg-brand-burgundy hover:text-white transition-all duration-300">
+                            Learn More
+                        </button>
+                    </div>
+                    
+                    <!-- Social Proof Counter -->
+                    <div class="flex items-center justify-center lg:justify-start mt-8 space-x-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-brand-burgundy" id="signupCounter">2,847</div>
+                            <div class="text-sm text-gray-600">Early Access Signups</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-brand-burgundy">500+</div>
+                            <div class="text-sm text-gray-600">Service Providers Ready</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Mockup phone with app interface -->
+                    <div class="relative mx-auto w-80 animate-float">
+                        <div class="bg-brand-burgundy rounded-3xl p-3 shadow-2xl">
+                            <!-- Mobile app interface mockup -->
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=800" alt="Mobile app interface showing map and service providers" class="rounded-2xl w-full h-auto" data-mock-image="true" data-implementation="Replace with actual app screenshot" />
+                        </div>
+                        
+                        <!-- Floating service badges -->
+                        <div class="absolute -left-4 top-16 bg-white rounded-full p-3 shadow-lg glass-effect animate-pulse">
+                            <span class="text-2xl">💄</span>
+                        </div>
+                        <div class="absolute -right-4 top-32 bg-white rounded-full p-3 shadow-lg glass-effect animate-pulse">
+                            <span class="text-2xl">✂️</span>
+                        </div>
+                        <div class="absolute -left-6 bottom-32 bg-white rounded-full p-3 shadow-lg glass-effect animate-pulse">
+                            <span class="text-2xl">💆</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Preview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-burgundy mb-4">
+                    Find Services Near You
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Our interactive map makes it easy to discover and connect with trusted service providers in your area.
+                </p>
+            </div>
+            
+            <div class="relative bg-gray-100 rounded-2xl overflow-hidden shadow-xl" style="height: 500px;">
+                <!-- Map background with pins -->
+                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=500" alt="City map view showing service provider locations" class="w-full h-full object-cover" />
+                
+                <!-- Overlay pins -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="grid grid-cols-3 gap-8">
+                        <div class="bg-brand-peach p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl">💇‍♀️</span>
+                        </div>
+                        <div class="bg-brand-peach p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl">💅</span>
+                        </div>
+                        <div class="bg-brand-peach p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl">🧘‍♀️</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map overlay info -->
+                <div class="absolute bottom-4 left-4 bg-white rounded-lg p-4 shadow-lg max-w-sm">
+                    <h4 class="font-semibold text-brand-burgundy mb-2">Sarah's Hair Studio</h4>
+                    <p class="text-sm text-gray-600 mb-2">4.9 ⭐ | 0.3 miles away</p>
+                    <div class="flex space-x-2">
+                        <span class="bg-brand-peach px-2 py-1 rounded text-xs">Available Now</span>
+                        <span class="bg-gray-100 px-2 py-1 rounded text-xs">$45-85</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section class="py-20 bg-gradient-peach">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-burgundy mb-4">
+                    Complete Lifestyle Services
+                </h2>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                    From beauty and grooming to wellness treatments, find everything you need in one place.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Beauty Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Professional hair stylist working on client's hair in modern salon -->
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Hair styling service in professional salon" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Hair & Beauty</h3>
+                        <p class="text-gray-600 mb-4">Professional hairstyling, coloring, makeup, and beauty treatments</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Hairstyling</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Makeup</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Coloring</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Wellness Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Relaxing spa massage therapy session with professional therapist -->
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Professional massage therapy in serene spa environment" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Wellness & Spa</h3>
+                        <p class="text-gray-600 mb-4">Massage therapy, aromatherapy, body treatments, and wellness services</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Massage</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Aromatherapy</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Body Care</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Grooming Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Professional barber providing detailed grooming service to male client -->
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Professional barber service with attention to detail" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Grooming & Barbering</h3>
+                        <p class="text-gray-600 mb-4">Professional cuts, beard grooming, and styling for all genders</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Haircuts</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Beard Care</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Styling</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skincare Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Esthetician performing professional facial skincare treatment -->
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Professional facial skincare treatment by certified esthetician" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Skincare & Facials</h3>
+                        <p class="text-gray-600 mb-4">Professional facials, acne treatments, and personalized skincare</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Facials</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Anti-aging</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Acne Treatment</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Nail Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Professional nail artist creating detailed nail art design -->
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Professional nail art and manicure service" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Nail Care & Art</h3>
+                        <p class="text-gray-600 mb-4">Manicures, pedicures, nail art, and extensions by skilled technicians</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Manicures</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Nail Art</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Extensions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Specialized Services -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <!-- Lash extension specialist working on client's eyelashes -->
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250" alt="Professional lash extension and beauty treatment" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-brand-burgundy mb-3">Specialized Services</h3>
+                        <p class="text-gray-600 mb-4">Lash extensions, threading, waxing, and other specialized treatments</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Lash Extensions</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Threading</span>
+                            <span class="bg-brand-peach px-3 py-1 rounded-full text-sm">Waxing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reliability Score System -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-brand-burgundy mb-6">
+                        Trust Through Transparency
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Our unique reliability scoring system ensures accountability and trust between clients and service providers.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-brand-burgundy font-bold text-xl">⭐</span>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-brand-burgundy mb-2">Client Reliability Score</h4>
+                                <p class="text-gray-600">Earn points for punctuality and positive interactions. Annual resets ensure fairness.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-brand-burgundy font-bold text-xl">🏆</span>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-brand-burgundy mb-2">Provider Excellence Rating</h4>
+                                <p class="text-gray-600">Permanent scores based on reviews, responsiveness, and service quality.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-brand-burgundy font-bold text-xl">🔒</span>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-brand-burgundy mb-2">Secure Transactions</h4>
+                                <p class="text-gray-600">Safe payments and automatic billing after service completion.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Reliability score interface mockup -->
+                    <div class="bg-gradient-brand rounded-2xl p-8 text-white shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-6 text-center">Your Reliability Score</h3>
+                        <div class="text-center mb-6">
+                            <div class="text-6xl font-bold mb-2">4.8</div>
+                            <div class="text-brand-peach-light">Excellent Rating</div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span>Punctuality</span>
+                                <div class="flex space-x-1">
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Communication</span>
+                                <div class="flex space-x-1">
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-burgundy-light rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Service Quality</span>
+                                <div class="flex space-x-1">
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                    <div class="w-4 h-4 bg-brand-peach rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gradient-peach">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-burgundy mb-4">
+                    What Service Providers Are Saying
+                </h2>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto">
+                    Join hundreds of professionals who are ready to grow their business with Patterned.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center mr-4">
+                            <span class="text-brand-burgundy font-bold">SM</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-brand-burgundy" data-bind="testimonial.name">Sarah Martinez</h4>
+                            <p class="text-sm text-gray-600" data-bind="testimonial.role">Hair Stylist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4" data-bind="testimonial.content">
+                        "I can't wait for Patterned to launch. The reliability scoring system will finally give clients the confidence to book with new stylists like me."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center mr-4">
+                            <span class="text-brand-burgundy font-bold">MJ</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-brand-burgundy" data-bind="testimonial.name">Marcus Johnson</h4>
+                            <p class="text-sm text-gray-600" data-bind="testimonial.role">Massage Therapist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4" data-bind="testimonial.content">
+                        "The map-based discovery feature is exactly what wellness professionals need. Clients will easily find us based on location and availability."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-brand-peach rounded-full flex items-center justify-center mr-4">
+                            <span class="text-brand-burgundy font-bold">LK</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-brand-burgundy" data-bind="testimonial.name">Lisa Kim</h4>
+                            <p class="text-sm text-gray-600" data-bind="testimonial.role">Esthetician</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4" data-bind="testimonial.content">
+                        "Having real-time booking and payment integration in one platform will streamline my entire business operation. This is revolutionary."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Form Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-brand-burgundy mb-4">
+                    Be First to Experience Patterned
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Join our waitlist for early access to the platform that's revolutionizing lifestyle services.
+                </p>
+            </div>
+            
+            <div class="bg-gradient-peach rounded-3xl p-8 md:p-12">
+                <form id="waitlistForm" class="max-w-2xl mx-auto" data-mock="true">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="firstName" class="block text-sm font-semibold text-brand-burgundy mb-2">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-burgundy focus:ring-2 focus:ring-brand-burgundy focus:outline-none transition-all duration-300"
+                                   placeholder="Enter your first name" data-bind="form.firstName">
+                            <div class="text-red-500 text-sm mt-1 hidden" id="firstNameError">Please enter your first name</div>
+                        </div>
+                        
+                        <div>
+                            <label for="lastName" class="block text-sm font-semibold text-brand-burgundy mb-2">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required 
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-burgundy focus:ring-2 focus:ring-brand-burgundy focus:outline-none transition-all duration-300"
+                                   placeholder="Enter your last name" data-bind="form.lastName">
+                            <div class="text-red-500 text-sm mt-1 hidden" id="lastNameError">Please enter your last name</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-sm font-semibold text-brand-burgundy mb-2">Email Address *</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-burgundy focus:ring-2 focus:ring-brand-burgundy focus:outline-none transition-all duration-300"
+                               placeholder="Enter your email address" data-bind="form.email">
+                        <div class="text-red-500 text-sm mt-1 hidden" id="emailError">Please enter a valid email address</div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="phone" class="block text-sm font-semibold text-brand-burgundy mb-2">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone" 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-burgundy focus:ring-2 focus:ring-brand-burgundy focus:outline-none transition-all duration-300"
+                               placeholder="Enter your phone number" data-bind="form.phone">
+                    </div>
+                    
+                    <div class="mb-8">
+                        <label class="flex items-start space-x-3">
+                            <input type="checkbox" id="newsletter" name="newsletter" class="mt-1 w-5 h-5 text-brand-burgundy border-gray-300 rounded focus:ring-brand-burgundy" data-bind="form.newsletter">
+                            <span class="text-sm text-gray-700">
+                                I'd like to receive updates about Patterned's launch, new features, and special offers for early adopters.
+                            </span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" id="submitBtn" 
+                            class="w-full bg-brand-burgundy text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-brand-burgundy-light transform hover:scale-[1.02] transition-all duration-300 shadow-lg"
+                            data-event="click:handleSubmit" data-implementation="Should validate form before submission">
+                        <span id="submitText">Join the Waitlist</span>
+                        <span id="loadingText" class="hidden">Joining Waitlist...</span>
+                    </button>
+                    
+                    <!-- Success Message -->
+                    <div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-3">🎉</span>
+                            <div>
+                                <h4 class="font-semibold">Welcome to the Patterned Family!</h4>
+                                <p class="text-sm">You're now on our waitlist. We'll notify you as soon as we launch!</p>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="text-center mt-8">
+                    <p class="text-sm text-gray-600">
+                        By joining our waitlist, you agree to our 
+                        <a href="#" class="text-brand-burgundy hover:underline">Terms of Service</a> and 
+                        <a href="#" class="text-brand-burgundy hover:underline">Privacy Policy</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-brand-burgundy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-brand-peach rounded-lg flex items-center justify-center">
+                            <span class="text-brand-burgundy font-bold text-xl">P</span>
+                        </div>
+                        <span class="text-3xl font-bold">Patterned</span>
+                    </div>
+                    <p class="text-brand-peach-light mb-6 max-w-md">
+                        Connecting clients with trusted lifestyle service providers. Simplifying discovery, booking, and payment for beauty, grooming, and wellness services.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-brand-burgundy-light rounded-full flex items-center justify-center hover:bg-brand-peach hover:text-brand-burgundy transition-colors duration-300">
+                            <span class="text-lg">📘</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-brand-burgundy-light rounded-full flex items-center justify-center hover:bg-brand-peach hover:text-brand-burgundy transition-colors duration-300">
+                            <span class="text-lg">📷</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-brand-burgundy-light rounded-full flex items-center justify-center hover:bg-brand-peach hover:text-brand-burgundy transition-colors duration-300">
+                            <span class="text-lg">🐦</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-brand-peach-light">
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Hair & Beauty</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Wellness & Spa</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Grooming & Barbering</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Skincare & Facials</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Nail Care & Art</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-brand-peach-light">
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">For Providers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Support</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors duration-300">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-brand-burgundy-light mt-12 pt-8 text-center text-brand-peach-light">
+                <p>&copy; 2024 Patterned. All rights reserved. | Revolutionizing lifestyle services one appointment at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function() {
+        // Counter animation for signup numbers
+        function animateCounter() {
+            const counter = document.getElementById('signupCounter');
+            let current = 0;
+            const target = 2847;
+            const increment = target / 100;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                counter.textContent = Math.floor(current).toLocaleString();
+            }, 30);
+        }
+
+        // Form validation and submission
+        function setupFormHandling() {
+            const form = document.getElementById('waitlistForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const submitText = document.getElementById('submitText');
+            const loadingText = document.getElementById('loadingText');
+            const successMessage = document.getElementById('successMessage');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Basic validation
+                const firstName = document.getElementById('firstName').value.trim();
+                const lastName = document.getElementById('lastName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                
+                let isValid = true;
+                
+                // Clear previous errors
+                document.querySelectorAll('[id$="Error"]').forEach(error => {
+                    error.classList.add('hidden');
+                });
+                
+                if (!firstName) {
+                    document.getElementById('firstNameError').classList.remove('hidden');
+                    isValid = false;
+                }
+                
+                if (!lastName) {
+                    document.getElementById('lastNameError').classList.remove('hidden');
+                    isValid = false;
+                }
+                
+                if (!email || !email.includes('@')) {
+                    document.getElementById('emailError').classList.remove('hidden');
+                    isValid = false;
+                }
+                
+                if (!isValid) return;
+                
+                // Show loading state
+                submitBtn.disabled = true;
+                submitText.classList.add('hidden');
+                loadingText.classList.remove('hidden');
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    form.classList.add('hidden');
+                    successMessage.classList.remove('hidden');
+                    
+                    // Update counter
+                    const counter = document.getElementById('signupCounter');
+                    const current = parseInt(counter.textContent.replace(',', ''));
+                    counter.textContent = (current + 1).toLocaleString();
+                    
+                    // TODO: Implement actual form submission to backend
+                    // fetch('/api/waitlist', { method: 'POST', body: formData })
+                }, 2000);
+            });
+        }
+
+        // Smooth scroll for navigation
+        function setupSmoothScroll() {
+            document.querySelectorAll('button[id*="Join"], button[id*="hero"]').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    document.querySelector('#waitlistForm').scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                });
+            });
+        }
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            animateCounter();
+            setupFormHandling();
+            setupSmoothScroll();
+        });
+    })();
+    </script>
+</body>
+</html>

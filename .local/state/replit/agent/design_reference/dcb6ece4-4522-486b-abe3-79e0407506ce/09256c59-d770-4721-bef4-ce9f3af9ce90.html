@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patterned - Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#fddbd0',
+                        secondary: '#442c2e',
+                        'primary-dark': '#fcb69c',
+                        'secondary-light': '#5d4245'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="font-inter bg-slate-50 text-slate-900">
+    <!-- @COMPONENT: AdminDashboard [main dashboard container] -->
+    <div class="flex min-h-screen">
+        
+        <!-- @COMPONENT: Sidebar [navigation sidebar] -->
+        <!-- @END_COMPONENT: Sidebar -->
+        <aside class="w-64 bg-white shadow-lg border-r border-slate-200 fixed h-full z-50">
+            <div class="p-6 border-b border-slate-200">
+                <div class="flex items-center space-x-3">
+                    <!-- Patterned logo with checkmark -->
+                    <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background-color: #442c2e;">
+                        <span class="text-white font-bold text-lg">P</span>
+                        <i class="fas fa-check text-primary text-sm ml-1"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-semibold text-xl text-secondary">Patterned</h1>
+                        <p class="text-xs text-slate-500">Admin Dashboard</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="p-4">
+                <ul class="space-y-2">
+                    <li>
+                        <a href="#dashboard" class="nav-item active flex items-center px-4 py-3 rounded-lg text-white font-medium" style="background-color: #442c2e;">
+                            <i class="fas fa-chart-line mr-3"></i>
+                            Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#users" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-users mr-3"></i>
+                            User Management
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#bookings" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-calendar-alt mr-3"></i>
+                            Bookings & Services
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#reviews" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-star mr-3"></i>
+                            Ratings & Reviews
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#revenue" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-dollar-sign mr-3"></i>
+                            Revenue Analytics
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#marketing" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-bullhorn mr-3"></i>
+                            Marketing
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#reports" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-file-alt mr-3"></i>
+                            Reports
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#admin-tools" class="nav-item flex items-center px-4 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                            <i class="fas fa-cog mr-3"></i>
+                            Admin Tools
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- @COMPONENT: MainContent [main dashboard content area] -->
+        <!-- @END_COMPONENT: MainContent -->
+        <main class="flex-1 ml-64 bg-slate-50">
+            
+            <!-- @COMPONENT: Header [dashboard header with user info] -->
+            <!-- @END_COMPONENT: Header -->
+            <header class="bg-white shadow-sm border-b border-slate-200 px-8 py-4">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h2 class="text-2xl font-semibold text-secondary">Analytics Dashboard</h2>
+                        <p class="text-slate-600 mt-1">Welcome back, Admin. Here's what's happening with Patterned today.</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="relative">
+                            <input type="text" placeholder="Search..." class="pl-10 pr-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary">
+                            <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400"></i>
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm">
+                            <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center">
+                                <span class="text-white font-medium">A</span>
+                            </div>
+                            <span class="text-slate-700">Admin User</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- @COMPONENT: DashboardContent [main analytics dashboard] -->
+            <!-- @END_COMPONENT: DashboardContent -->
+            <div class="p-8">
+                
+                <!-- Time Filter Controls -->
+                <div class="mb-8">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm font-medium text-slate-700">Time Period:</span>
+                        <div class="flex bg-slate-100 rounded-lg p-1">
+                            <button class="px-4 py-2 text-sm font-medium text-white rounded-md transition-colors" style="background-color: #442c2e;">Today</button>
+                            <button class="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Week</button>
+                            <button class="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Month</button>
+                            <button class="px-4 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Year</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KPI Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    
+                    <!-- @COMPONENT: KPICard [individual KPI metric card] -->
+                    <!-- @END_COMPONENT: KPICard -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md transition-shadow">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-slate-600">Total Active Users</p>
+                                <p class="text-2xl font-bold text-secondary mt-2" data-bind="totalUsers">12,847</p>
+                                <p class="text-sm text-green-600 mt-1">
+                                    <i class="fas fa-arrow-up mr-1"></i>
+                                    +12.5% from last week
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background-color: #fddbd0;">
+                                <i class="fas fa-users text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md transition-shadow">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-slate-600">New Signups</p>
+                                <p class="text-2xl font-bold text-secondary mt-2" data-bind="newSignups">284</p>
+                                <p class="text-sm text-green-600 mt-1">
+                                    <i class="fas fa-arrow-up mr-1"></i>
+                                    +8.2% today
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background-color: #fddbd0;">
+                                <i class="fas fa-user-plus text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md transition-shadow">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-slate-600">Total Bookings</p>
+                                <p class="text-2xl font-bold text-secondary mt-2" data-bind="totalBookings">3,456</p>
+                                <p class="text-sm text-green-600 mt-1">
+                                    <i class="fas fa-arrow-up mr-1"></i>
+                                    +15.3% this month
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background-color: #fddbd0;">
+                                <i class="fas fa-calendar-check text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 hover:shadow-md transition-shadow">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-slate-600">Revenue Generated</p>
+                                <p class="text-2xl font-bold text-secondary mt-2" data-bind="totalRevenue">$89,247</p>
+                                <p class="text-sm text-green-600 mt-1">
+                                    <i class="fas fa-arrow-up mr-1"></i>
+                                    +22.1% this month
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background-color: #fddbd0;">
+                                <i class="fas fa-dollar-sign text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Row -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                    
+                    <!-- @COMPONENT: BookingsChart [bookings over time chart] -->
+                    <!-- @END_COMPONENT: BookingsChart -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-semibold text-secondary">Bookings Over Time</h3>
+                            <select class="text-sm border border-slate-300 rounded-lg px-3 py-1 focus:ring-2 focus:ring-primary focus:border-primary">
+                                <option>Last 7 days</option>
+                                <option>Last 30 days</option>
+                                <option>Last 3 months</option>
+                            </select>
+                        </div>
+                        <div class="h-64">
+                            <canvas id="bookingsChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- @COMPONENT: RevenueChart [revenue by category chart] -->
+                    <!-- @END_COMPONENT: RevenueChart -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-semibold text-secondary">Revenue by Service Category</h3>
+                            <button class="text-sm text-slate-600 hover:text-slate-900">
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                        <div class="h-64">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Dashboard Sections -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    
+                    <!-- @COMPONENT: TopProviders [top rated providers] -->
+                    <!-- @END_COMPONENT: TopProviders -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-secondary mb-4">Top Rated Providers</h3>
+                        <div class="space-y-4">
+                            <!-- @MAP: topProviders.map(provider => ( -->
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                                        <span class="text-secondary font-medium text-sm" data-mock="true">SB</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-medium text-secondary" data-bind="provider.name" data-mock="true">Sarah Beauty</p>
+                                        <p class="text-sm text-slate-600" data-bind="provider.service" data-mock="true">Hair & Makeup</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-1">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <span class="text-sm font-medium" data-bind="provider.rating" data-mock="true">4.9</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                                        <span class="text-secondary font-medium text-sm" data-mock="true">MT</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-medium text-secondary" data-bind="provider.name" data-mock="true">Mike's Barbershop</p>
+                                        <p class="text-sm text-slate-600" data-bind="provider.service" data-mock="true">Barbering</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-1">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <span class="text-sm font-medium" data-bind="provider.rating" data-mock="true">4.8</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                                        <span class="text-secondary font-medium text-sm" data-mock="true">ZS</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-medium text-secondary" data-bind="provider.name" data-mock="true">Zen Spa</p>
+                                        <p class="text-sm text-slate-600" data-bind="provider.service" data-mock="true">Wellness</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-1">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <span class="text-sm font-medium" data-bind="provider.rating" data-mock="true">4.7</span>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                        <button class="w-full mt-4 py-2 text-sm text-secondary hover:text-secondary-light transition-colors border border-slate-200 rounded-lg hover:border-primary">
+                            View All Providers
+                        </button>
+                    </div>
+
+                    <!-- @COMPONENT: ServiceCategories [service performance] -->
+                    <!-- @END_COMPONENT: ServiceCategories -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-secondary mb-4">Service Performance</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm font-medium text-slate-700">Hair & Beauty</span>
+                                <span class="text-sm text-green-600 font-medium">+18%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="h-2 rounded-full" style="width: 78%; background-color: #fddbd0;"></div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm font-medium text-slate-700">Wellness</span>
+                                <span class="text-sm text-green-600 font-medium">+12%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="h-2 rounded-full" style="width: 65%; background-color: #fcb69c;"></div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm font-medium text-slate-700">Skincare</span>
+                                <span class="text-sm text-green-600 font-medium">+8%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="h-2 rounded-full" style="width: 52%; background-color: #442c2e;"></div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm font-medium text-slate-700">Nails</span>
+                                <span class="text-sm text-green-600 font-medium">+5%</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2">
+                                <div class="h-2 rounded-full" style="width: 43%; background-color: #5d4245;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- @COMPONENT: RecentActivity [recent platform activity] -->
+                    <!-- @END_COMPONENT: RecentActivity -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-secondary mb-4">Recent Activity</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mt-0.5">
+                                    <i class="fas fa-check text-green-600 text-sm"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="text-sm text-slate-900" data-mock="true">New provider "Luxe Nails" approved</p>
+                                    <p class="text-xs text-slate-500">2 minutes ago</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mt-0.5">
+                                    <i class="fas fa-calendar text-blue-600 text-sm"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="text-sm text-slate-900" data-mock="true">125 new bookings today</p>
+                                    <p class="text-xs text-slate-500">15 minutes ago</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center mt-0.5">
+                                    <i class="fas fa-star text-yellow-600 text-sm"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="text-sm text-slate-900" data-mock="true">Average rating increased to 4.8</p>
+                                    <p class="text-xs text-slate-500">1 hour ago</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mt-0.5">
+                                    <i class="fas fa-users text-secondary text-sm"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="text-sm text-slate-900" data-mock="true">1,250 new user registrations</p>
+                                    <p class="text-xs text-slate-500">3 hours ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions and Status Row -->
+                <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    
+                    <!-- @COMPONENT: QuickActions [quick admin actions] -->
+                    <!-- @END_COMPONENT: QuickActions -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-secondary mb-4">Quick Actions</h3>
+                        <div class="grid grid-cols-2 gap-3">
+                            <button data-event="click:handleApproveProviders" class="flex items-center justify-center p-4 border border-slate-200 rounded-lg hover:border-primary hover:bg-slate-50 transition-all">
+                                <div class="text-center">
+                                    <i class="fas fa-user-check text-2xl text-secondary mb-2"></i>
+                                    <p class="text-sm font-medium text-slate-700">Approve Providers</p>
+                                    <p class="text-xs text-slate-500">12 pending</p>
+                                </div>
+                            </button>
+                            <button data-event="click:handleExportData" class="flex items-center justify-center p-4 border border-slate-200 rounded-lg hover:border-primary hover:bg-slate-50 transition-all">
+                                <div class="text-center">
+                                    <i class="fas fa-download text-2xl text-secondary mb-2"></i>
+                                    <p class="text-sm font-medium text-slate-700">Export Data</p>
+                                    <p class="text-xs text-slate-500">Generate report</p>
+                                </div>
+                            </button>
+                            <button data-event="click:handleSendNotifications" class="flex items-center justify-center p-4 border border-slate-200 rounded-lg hover:border-primary hover:bg-slate-50 transition-all">
+                                <div class="text-center">
+                                    <i class="fas fa-bell text-2xl text-secondary mb-2"></i>
+                                    <p class="text-sm font-medium text-slate-700">Send Notifications</p>
+                                    <p class="text-xs text-slate-500">Broadcast</p>
+                                </div>
+                            </button>
+                            <button data-event="click:handleViewReports" class="flex items-center justify-center p-4 border border-slate-200 rounded-lg hover:border-primary hover:bg-slate-50 transition-all">
+                                <div class="text-center">
+                                    <i class="fas fa-chart-bar text-2xl text-secondary mb-2"></i>
+                                    <p class="text-sm font-medium text-slate-700">View Reports</p>
+                                    <p class="text-xs text-slate-500">Analytics</p>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- @COMPONENT: SystemStatus [system health indicators] -->
+                    <!-- @END_COMPONENT: SystemStatus -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-secondary mb-4">System Status</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                                    <span class="text-sm font-medium text-slate-700">API Status</span>
+                                </div>
+                                <span class="text-sm text-green-600">Operational</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                                    <span class="text-sm font-medium text-slate-700">Database</span>
+                                </div>
+                                <span class="text-sm text-green-600">Healthy</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                                    <span class="text-sm font-medium text-slate-700">Payment Gateway</span>
+                                </div>
+                                <span class="text-sm text-green-600">Active</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                                    <span class="text-sm font-medium text-slate-700">Email Service</span>
+                                </div>
+                                <span class="text-sm text-yellow-600">Degraded</span>
+                            </div>
+
+                            <div class="mt-6 p-3 bg-slate-50 rounded-lg">
+                                <div class="flex items-center justify-between text-sm">
+                                    <span class="text-slate-600">Server Load</span>
+                                    <span class="font-medium text-slate-900">68%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2 mt-2">
+                                    <div class="h-2 rounded-full" style="width: 68%; background-color: #fddbd0;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // TODO: Implement business logic, API calls, and state management
+        
+        (() => {
+            // Chart initialization and data visualization
+            const initializeCharts = () => {
+                // Bookings Over Time Chart
+                const bookingsCtx = document.getElementById('bookingsChart')?.getContext('2d');
+                if (bookingsCtx) {
+                    new Chart(bookingsCtx, {
+                        type: 'line',
+                        data: {
+                            labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                            datasets: [{
+                                label: 'Bookings',
+                                data: [65, 78, 90, 81, 96, 105, 89],
+                                borderColor: '#442c2e',
+                                backgroundColor: 'rgba(253, 219, 208, 0.1)',
+                                tension: 0.4,
+                                fill: true
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            scales: {
+                                y: { beginAtZero: true }
+                            },
+                            plugins: {
+                                legend: { display: false }
+                            }
+                        }
+                    });
+                }
+
+                // Revenue by Category Chart
+                const revenueCtx = document.getElementById('revenueChart')?.getContext('2d');
+                if (revenueCtx) {
+                    new Chart(revenueCtx, {
+                        type: 'doughnut',
+                        data: {
+                            labels: ['Hair & Beauty', 'Wellness', 'Skincare', 'Nails', 'Other'],
+                            datasets: [{
+                                data: [35, 25, 20, 15, 5],
+                                backgroundColor: [
+                                    '#fddbd0',
+                                    '#fcb69c',
+                                    '#442c2e',
+                                    '#5d4245',
+                                    '#e2e8f0'
+                                ],
+                                borderWidth: 0
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: {
+                                    position: 'bottom',
+                                    labels: { usePointStyle: true }
+                                }
+                            }
+                        }
+                    });
+                }
+            };
+
+            // Navigation handling
+            const handleNavigation = () => {
+                const navItems = document.querySelectorAll('.nav-item');
+                navItems.forEach(item => {
+                    item.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        navItems.forEach(nav => nav.classList.remove('active'));
+                        item.classList.add('active');
+                        // TODO: Handle section switching and content updates
+                    });
+                });
+            };
+
+            // Interactive elements
+            const addInteractivity = () => {
+                const timeFilterButtons = document.querySelectorAll('.flex.bg-slate-100 button');
+                timeFilterButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        timeFilterButtons.forEach(btn => {
+                            btn.classList.remove('text-white');
+                            btn.style.backgroundColor = 'transparent';
+                        });
+                        button.classList.add('text-white');
+                        button.style.backgroundColor = '#442c2e';
+                        // TODO: Update dashboard data based on time filter
+                    });
+                });
+            };
+
+            // Initialize dashboard
+            document.addEventListener('DOMContentLoaded', () => {
+                initializeCharts();
+                handleNavigation();
+                addInteractivity();
+            });
+        })();
+    </script>
+    <!-- @END_COMPONENT: AdminDashboard -->
+</body>
+</html>

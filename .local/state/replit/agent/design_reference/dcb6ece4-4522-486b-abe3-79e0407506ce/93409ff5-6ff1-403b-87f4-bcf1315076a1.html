@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patterned - Coming Soon to the UK | Lifestyle Services at Your Fingertips</title>
+    <meta name="description" content="Join the waitlist for Patterned - the UK's newest lifestyle services locator app connecting you with beauty, grooming, and wellness professionals nationwide.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'patterned-peach': '#fddbd0',
+                        'patterned-burgundy': '#442c2e',
+                        'patterned-light': '#fef7f5',
+                        'patterned-dark': '#2d1b1d'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'bounce-gentle': 'bounceGentle 2s infinite'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+        
+        @keyframes bounceGentle {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #fddbd0 0%, #442c2e 100%);
+        }
+        
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(253, 219, 208, 0.1);
+            border: 1px solid rgba(253, 219, 208, 0.2);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(68, 44, 46, 0.1);
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-gradient-to-br from-patterned-light to-white">
+    <!-- @COMPONENT: Header -->
+    <header class="fixed top-0 w-full z-50 glass-effect">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==" 
+                         alt="Patterned Logo" 
+                         class="w-12 h-12 rounded-full bg-patterned-burgundy"
+                         data-mock="true"
+                         data-implementation="Replace with actual Patterned logo from uploaded file">
+                    <span class="text-2xl font-bold text-patterned-burgundy">Patterned</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#features" class="text-patterned-burgundy hover:text-patterned-peach transition-colors">Features</a>
+                    <a href="#services" class="text-patterned-burgundy hover:text-patterned-peach transition-colors">Services</a>
+                    <a href="#about" class="text-patterned-burgundy hover:text-patterned-peach transition-colors">About</a>
+                    <button class="bg-patterned-burgundy text-white px-6 py-2 rounded-full hover:bg-patterned-dark transition-colors">
+                        Join Waitlist
+                    </button>
+                </div>
+                <button class="md:hidden text-patterned-burgundy">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section class="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-slide-up">
+                    <div class="inline-flex items-center bg-patterned-peach/20 rounded-full px-4 py-2 mb-6">
+                        <i class="fas fa-map-marker-alt text-patterned-burgundy mr-2"></i>
+                        <span class="text-patterned-burgundy font-medium">Coming Soon to the UK</span>
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-6xl font-bold text-patterned-burgundy mb-6 leading-tight">
+                        Your Lifestyle Services,
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-patterned-peach to-patterned-burgundy">
+                            Perfectly Patterned
+                        </span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Connect with the UK's finest beauty, grooming, and wellness professionals. Book appointments, discover local talent, and elevate your self-care routine with Patterned.
+                    </p>
+                    
+                    <!-- @COMPONENT: Waitlist Form -->
+                    <div class="bg-white rounded-2xl shadow-xl p-8 border border-patterned-peach/30">
+                        <h3 class="text-2xl font-semibold text-patterned-burgundy mb-4">Join the UK Waitlist</h3>
+                        <p class="text-gray-600 mb-6">Be the first to experience lifestyle services like never before.</p>
+                        
+                        <form id="waitlistForm" class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                    <input type="text" 
+                                           data-bind="user.firstName"
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-patterned-peach focus:border-transparent transition-all"
+                                           placeholder="Enter your first name" 
+                                           required>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                    <input type="text" 
+                                           data-bind="user.lastName"
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-patterned-peach focus:border-transparent transition-all"
+                                           placeholder="Enter your last name" 
+                                           required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" 
+                                       data-bind="user.email"
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-patterned-peach focus:border-transparent transition-all"
+                                       placeholder="your.email@example.com" 
+                                       required>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Location (Optional)</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-patterned-peach focus:border-transparent transition-all">
+                                    <option value="">Select your region</option>
+                                    <option value="london">London</option>
+                                    <option value="manchester">Manchester</option>
+                                    <option value="birmingham">Birmingham</option>
+                                    <option value="glasgow">Glasgow</option>
+                                    <option value="liverpool">Liverpool</option>
+                                    <option value="edinburgh">Edinburgh</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" 
+                                    data-event="click:handleWaitlistSubmit"
+                                    class="w-full bg-gradient-to-r from-patterned-burgundy to-patterned-dark text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                                <i class="fas fa-star mr-2"></i>
+                                Secure My Early Access
+                            </button>
+                        </form>
+                        
+                        <div class="flex items-center justify-center mt-6 space-x-4 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <i class="fas fa-users text-patterned-burgundy mr-2"></i>
+                                <span data-bind="waitlist.count">2,847</span> people waiting
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-patterned-burgundy mr-2"></i>
+                                Launch Q2 2024
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: Waitlist Form -->
+                </div>
+                
+                <div class="relative animate-fade-in">
+                    <!-- Hero image showcasing UK beauty salon -->
+                    <!-- A modern, elegant UK beauty salon interior with soft lighting and contemporary styling -->
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Modern UK beauty salon interior" 
+                         class="rounded-3xl shadow-2xl w-full h-auto">
+                    
+                    <!-- Floating stats cards -->
+                    <div class="absolute -bottom-8 -left-8 bg-white rounded-2xl p-6 shadow-xl animate-bounce-gentle">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-patterned-peach rounded-full p-3">
+                                <i class="fas fa-star text-patterned-burgundy text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-2xl text-patterned-burgundy">4.9★</div>
+                                <div class="text-sm text-gray-600">Average Rating</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -top-8 -right-8 bg-white rounded-2xl p-6 shadow-xl animate-bounce-gentle" style="animation-delay: 0.5s;">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-patterned-burgundy rounded-full p-3">
+                                <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-2xl text-patterned-burgundy">1000+</div>
+                                <div class="text-sm text-gray-600">UK Locations</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-patterned-burgundy mb-4">Why UK Professionals Choose Patterned</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience the future of lifestyle service bookings with our innovative platform designed for the UK market.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- @MAP: features.map(feature => ( -->
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20">
+                    <div class="bg-patterned-peach rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-map-marker-alt text-patterned-burgundy text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-patterned-burgundy mb-4">Interactive UK Map</h3>
+                    <p class="text-gray-600 leading-relaxed">Discover lifestyle services across the entire UK with our intelligent map-based search. Find professionals in your area instantly.</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20">
+                    <div class="bg-patterned-burgundy rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-calendar-check text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-patterned-burgundy mb-4">Real-Time Booking</h3>
+                    <p class="text-gray-600 leading-relaxed">Book appointments instantly with real-time availability. No more phone calls or waiting for confirmations.</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20">
+                    <div class="bg-patterned-peach rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-patterned-burgundy text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-patterned-burgundy mb-4">Reliability Score</h3>
+                    <p class="text-gray-600 leading-relaxed">Our unique scoring system ensures quality and accountability for both clients and service providers across the UK.</p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Features Section -->
+
+    <!-- @COMPONENT: Services Showcase -->
+    <section id="services" class="py-20 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Complete Lifestyle Services Across the UK</h2>
+                <p class="text-xl text-patterned-light max-w-3xl mx-auto">From beauty and grooming to wellness and self-care, connect with certified professionals nationwide.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: serviceCategories.map(category => ( -->
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Professional hairstylist working in a modern UK salon -->
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional hair styling services" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Hair & Styling</h3>
+                    <p class="text-patterned-light mb-4">Cuts, colours, styling, and treatments</p>
+                    <div class="text-sm text-patterned-light">£25 - £150</div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Relaxing wellness spa treatment in a modern UK setting -->
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Wellness and spa treatments" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Wellness & Spa</h3>
+                    <p class="text-patterned-light mb-4">Massages, aromatherapy, body treatments</p>
+                    <div class="text-sm text-patterned-light">£40 - £200</div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Professional skincare treatment in a UK beauty clinic -->
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional skincare treatments" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Skincare</h3>
+                    <p class="text-patterned-light mb-4">Facials, anti-aging, acne treatments</p>
+                    <div class="text-sm text-patterned-light">£35 - £120</div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Professional nail art and manicure services -->
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional nail services" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Nails & Beauty</h3>
+                    <p class="text-patterned-light mb-4">Manicures, pedicures, nail art</p>
+                    <div class="text-sm text-patterned-light">£20 - £80</div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Professional makeup artist applying makeup -->
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional makeup services" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Makeup & Events</h3>
+                    <p class="text-patterned-light mb-4">Bridal, special events, consultations</p>
+                    <div class="text-sm text-patterned-light">£50 - £300</div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover-lift border border-white/20">
+                    <!-- Professional barber providing grooming services -->
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional barbering services" 
+                         class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-xl font-semibold text-white mb-2">Barbering</h3>
+                    <p class="text-patterned-light mb-4">Cuts, shaves, beard grooming</p>
+                    <div class="text-sm text-patterned-light">£15 - £60</div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Services Showcase -->
+
+    <!-- @COMPONENT: App Preview -->
+    <section class="py-20 bg-patterned-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-patterned-burgundy mb-6">Experience the Future of Lifestyle Services</h2>
+                    <p class="text-xl text-gray-600 mb-8">Our mobile app brings together the UK's finest service providers with innovative features designed for modern lifestyles.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-patterned-burgundy rounded-full p-2 mt-1">
+                                <i class="fas fa-mobile-alt text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-patterned-burgundy mb-2">Mobile-First Design</h3>
+                                <p class="text-gray-600">Intuitive interface optimized for on-the-go booking and discovery.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-patterned-burgundy rounded-full p-2 mt-1">
+                                <i class="fas fa-credit-card text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-patterned-burgundy mb-2">Secure Payments</h3>
+                                <p class="text-gray-600">Contactless payments with all major UK payment methods supported.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-patterned-burgundy rounded-full p-2 mt-1">
+                                <i class="fas fa-bell text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-patterned-burgundy mb-2">Smart Notifications</h3>
+                                <p class="text-gray-600">Never miss an appointment with intelligent reminders and updates.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Modern mobile app interface mockup -->
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=800" 
+                         alt="Patterned mobile app interface" 
+                         class="rounded-3xl shadow-2xl w-full max-w-md mx-auto">
+                    
+                    <!-- Floating feature cards -->
+                    <div class="absolute -left-8 top-1/3 bg-white rounded-2xl p-4 shadow-xl animate-bounce-gentle">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <span class="font-semibold text-patterned-burgundy">5.0</span>
+                        </div>
+                        <div class="text-sm text-gray-600">App Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: App Preview -->
+
+    <!-- @COMPONENT: Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-patterned-burgundy mb-4">What UK Professionals Are Saying</h2>
+                <p class="text-xl text-gray-600">Early access members across the UK share their excitement</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- @MAP: testimonials.map(testimonial => ( -->
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <!-- Professional hairstylist from London -->
+                        <img src="https://pixabay.com/get/g183461a630f81a01bd515aeaa81a0f26d2ef7c10ab287172552b7c7e299da2d7788e20ca9c4f8fac43edd71f0c08977f1bb2af8322d57f6156350103a3304b5f_1280.jpg" 
+                             alt="Sarah Mitchell, Hairstylist" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold text-patterned-burgundy">Sarah Mitchell</h4>
+                            <p class="text-sm text-gray-600">Hairstylist, London</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">"Finally, a platform built for UK professionals! Can't wait to showcase my work and connect with clients across London."</p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <!-- Professional massage therapist from Manchester -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=100&h=100" 
+                             alt="James Thompson, Massage Therapist" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold text-patterned-burgundy">James Thompson</h4>
+                            <p class="text-sm text-gray-600">Massage Therapist, Manchester</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">"The reliability scoring system gives me confidence that I'll connect with serious clients. This will transform my business."</p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-patterned-light to-white rounded-2xl p-8 hover-lift border border-patterned-peach/20" data-mock="true">
+                    <div class="flex items-center mb-6">
+                        <!-- Professional nail technician from Birmingham -->
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=100&h=100" 
+                             alt="Emma Roberts, Nail Technician" 
+                             class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold text-patterned-burgundy">Emma Roberts</h4>
+                            <p class="text-sm text-gray-600">Nail Technician, Birmingham</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">"Real-time booking will save me hours! Plus the map feature means clients can easily find my studio. Brilliant concept."</p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Testimonials -->
+
+    <!-- @COMPONENT: Final CTA -->
+    <section class="py-20 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Transform Your Lifestyle Services Experience?</h2>
+            <p class="text-xl text-patterned-light mb-8">Join thousands of UK professionals and clients waiting for the ultimate lifestyle services platform.</p>
+            
+            <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 mb-8">
+                <div class="grid md:grid-cols-3 gap-6 text-center">
+                    <div>
+                        <div class="text-3xl font-bold text-white" data-bind="stats.waitlistCount">2,847</div>
+                        <div class="text-patterned-light">People Waiting</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-white">50+</div>
+                        <div class="text-patterned-light">UK Cities</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-white">Q2 2024</div>
+                        <div class="text-patterned-light">Launch Date</div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="bg-white text-patterned-burgundy px-10 py-4 rounded-full text-lg font-semibold hover:shadow-xl transform hover:scale-105 transition-all duration-300 inline-flex items-center">
+                <i class="fas fa-rocket mr-3"></i>
+                Join the Waitlist Now
+            </button>
+            
+            <p class="text-sm text-patterned-light mt-4">✨ Early access • 🎁 Exclusive launch bonuses • 🇬🇧 UK-wide coverage</p>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Final CTA -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-patterned-dark text-patterned-light py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==" 
+                             alt="Patterned Logo" 
+                             class="w-8 h-8 rounded-full bg-patterned-peach"
+                             data-mock="true">
+                        <span class="text-xl font-bold">Patterned</span>
+                    </div>
+                    <p class="text-sm mb-4">Connecting the UK with exceptional lifestyle services.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-patterned-peach hover:text-white transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-patterned-peach hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-patterned-peach hover:text-white transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Company</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Press</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">For Professionals</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Join as Provider</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Business Resources</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Marketing Tools</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Legal</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">Cookie Policy</a></li>
+                        <li><a href="#" class="hover:text-patterned-peach transition-colors">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-patterned-burgundy mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2024 Patterned. All rights reserved. | Made with ❤️ for the UK</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement form validation and submission logic
+        (function() {
+            // Form handling with validation
+            const waitlistForm = document.getElementById('waitlistForm');
+            
+            if (waitlistForm) {
+                waitlistForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // TODO: Implement actual form submission to backend
+                    // TODO: Add email validation
+                    // TODO: Store user data in database
+                    // TODO: Send confirmation email
+                    
+                    // Mock success behavior
+                    const formData = new FormData(this);
+                    const email = formData.get('email');
+                    
+                    // Show success state
+                    this.innerHTML = `
+                        <div class="text-center py-8">
+                            <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-check text-green-600 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-semibold text-patterned-burgundy mb-2">Welcome to Patterned!</h3>
+                            <p class="text-gray-600 mb-4">You're now on our exclusive UK waitlist. We'll notify you as soon as we launch!</p>
+                            <div class="bg-patterned-light rounded-lg p-4">
+                                <p class="text-sm text-patterned-burgundy font-medium">🎉 Early access secured • 📧 Confirmation sent • 🇬🇧 UK launch Q2 2024</p>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // TODO: Implement real-time waitlist counter updates
+            // TODO: Add analytics tracking for user interactions
+            // TODO: Implement newsletter signup functionality
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,783 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patterned - Coming Soon to London | Lifestyle Services at Your Fingertips</title>
+    <meta name="description" content="Join the waitlist for Patterned, London's premier lifestyle services app. Connect with top beauty, grooming, and wellness professionals in your area.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'peach': '#fddbd0',
+                    'burgundy': '#442c2e',
+                    'peach-light': '#fef2ef',
+                    'burgundy-light': '#5a3a3c'
+                },
+                fontFamily: {
+                    'inter': ['Inter', 'sans-serif']
+                },
+                animation: {
+                    'fade-in-up': 'fadeInUp 0.6s ease-out',
+                    'fade-in': 'fadeIn 0.8s ease-out',
+                    'bounce-gentle': 'bounceGentle 2s infinite',
+                    'pulse-gentle': 'pulseGentle 3s infinite'
+                }
+            }
+        }
+    };
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes bounceGentle {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+        
+        @keyframes pulseGentle {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #fef2ef 0%, #ffffff 50%, #f8f9fa 100%);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            transition: all 0.3s ease;
+        }
+        
+        .floating-form {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-burgundy rounded-full flex items-center justify-center">
+                        <i class="fas fa-check text-peach text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold text-burgundy">Patterned</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#services" class="text-gray-600 hover:text-burgundy transition-colors">Services</a>
+                    <a href="#about" class="text-gray-600 hover:text-burgundy transition-colors">About</a>
+                    <a href="#waitlist" class="bg-burgundy text-white px-4 py-2 rounded-lg hover:bg-burgundy-light transition-colors">Join Waitlist</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 gradient-bg overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="animate-fade-in-up">
+                        <div class="inline-flex items-center bg-peach/20 text-burgundy px-4 py-2 rounded-full text-sm font-medium mb-6">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            Coming Soon to London
+                        </div>
+                        
+                        <h1 class="text-4xl md:text-6xl font-bold text-burgundy mb-6 leading-tight">
+                            Your Lifestyle<br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-burgundy to-burgundy-light">Services</span><br>
+                            Reimagined
+                        </h1>
+                        
+                        <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                            Connect with London's finest beauty, grooming, and wellness professionals. 
+                            Book with confidence using our revolutionary reliability scoring system.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                            <button onclick="scrollToWaitlist()" class="bg-burgundy text-white px-8 py-4 rounded-xl font-semibold hover:bg-burgundy-light transition-all duration-300 transform hover:scale-105">
+                                <i class="fas fa-bell mr-2"></i>
+                                Join the Waitlist
+                            </button>
+                            <button class="border-2 border-burgundy text-burgundy px-8 py-4 rounded-xl font-semibold hover:bg-burgundy hover:text-white transition-all duration-300">
+                                <i class="fas fa-play mr-2"></i>
+                                Watch Demo
+                            </button>
+                        </div>
+                        
+                        <div class="flex items-center justify-center lg:justify-start space-x-8 text-sm text-gray-500">
+                            <div class="flex items-center">
+                                <div class="flex -space-x-2 mr-3">
+                                    <div class="w-8 h-8 bg-gray-300 rounded-full border-2 border-white"></div>
+                                    <div class="w-8 h-8 bg-gray-400 rounded-full border-2 border-white"></div>
+                                    <div class="w-8 h-8 bg-gray-500 rounded-full border-2 border-white"></div>
+                                </div>
+                                <span data-counter="2847">2,847</span> people waiting
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative animate-fade-in">
+                    <!-- London skyline with beauty salon -->
+                    <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Modern London beauty salon interior" 
+                         class="rounded-2xl shadow-2xl w-full h-auto">
+                    
+                    <!-- Floating UI Elements -->
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg animate-bounce-gentle">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <span class="text-sm font-medium text-gray-700">Available Now</span>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-4 shadow-lg animate-pulse-gentle">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-peach rounded-full flex items-center justify-center">
+                                <i class="fas fa-star text-burgundy"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold text-gray-800">4.9 Reliability Score</div>
+                                <div class="text-xs text-gray-500">Trusted Professional</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-burgundy mb-4">
+                    Discover London's Best Lifestyle Services
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    From Shoreditch to Kensington, find verified professionals across London's diverse neighborhoods
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Beauty Services -->
+                <div class="service-card bg-gradient-to-br from-peach-light to-white p-8 rounded-2xl shadow-lg">
+                    <!-- Modern London hair salon -->
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Professional hairstylist working in modern London salon" 
+                         class="w-full h-48 object-cover rounded-xl mb-6">
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-burgundy rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-cut text-peach text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-burgundy">Beauty & Hair</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Professional styling, coloring, and treatments from London's top salons and independent stylists.</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>Available across Central London</span>
+                    </div>
+                </div>
+                
+                <!-- Grooming Services -->
+                <div class="service-card bg-gradient-to-br from-gray-50 to-white p-8 rounded-2xl shadow-lg">
+                    <!-- Traditional London barbershop -->
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Traditional London barbershop with vintage chairs" 
+                         class="w-full h-48 object-cover rounded-xl mb-6">
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-burgundy rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-user-tie text-peach text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-burgundy">Men's Grooming</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Traditional and modern barbering services, beard styling, and premium grooming experiences.</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>From Soho to Canary Wharf</span>
+                    </div>
+                </div>
+                
+                <!-- Wellness Services -->
+                <div class="service-card bg-gradient-to-br from-peach-light to-white p-8 rounded-2xl shadow-lg">
+                    <!-- London spa and wellness center -->
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250" 
+                         alt="Serene wellness spa treatment room in London" 
+                         class="w-full h-48 object-cover rounded-xl mb-6">
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-burgundy rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-spa text-peach text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-burgundy">Wellness & Spa</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Massage therapy, skincare treatments, and holistic wellness services for your well-being.</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>Premium locations citywide</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- London Coverage Map Preview -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-burgundy mb-6">
+                        Covering All of London
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        From Zone 1 to the outer boroughs, Patterned connects you with trusted professionals 
+                        wherever you are in London.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-3 h-3 bg-burgundy rounded-full mr-4"></div>
+                            <span class="text-gray-700">Central London (Zones 1-2)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-3 h-3 bg-peach rounded-full mr-4"></div>
+                            <span class="text-gray-700">Greater London (Zones 3-6)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-3 h-3 bg-gray-400 rounded-full mr-4"></div>
+                            <span class="text-gray-500">Expanding Soon</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- London map with lifestyle service locations -->
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="London cityscape showing coverage areas for lifestyle services" 
+                         class="rounded-2xl shadow-xl w-full h-auto">
+                    
+                    <!-- Interactive pins overlay -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="relative w-full h-full">
+                            <div class="absolute top-1/4 left-1/3 w-4 h-4 bg-burgundy rounded-full animate-pulse"></div>
+                            <div class="absolute top-1/2 right-1/3 w-4 h-4 bg-peach rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
+                            <div class="absolute bottom-1/3 left-1/2 w-4 h-4 bg-burgundy rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reliability Score System -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-burgundy mb-4">
+                    Trust Through Transparency
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our revolutionary reliability scoring system ensures quality and accountability for both clients and service providers
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1">
+                    <!-- Mobile app interface mockup -->
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=500&h=600" 
+                         alt="Patterned mobile app interface showing reliability scores" 
+                         class="rounded-2xl shadow-xl w-full h-auto max-w-md mx-auto">
+                </div>
+                
+                <div class="order-1 lg:order-2">
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-shield-alt text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-burgundy mb-2">Verified Professionals</h3>
+                                <p class="text-gray-600">All service providers undergo thorough verification and maintain ongoing reliability scores based on client feedback and performance.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-chart-line text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-burgundy mb-2">Performance Tracking</h3>
+                                <p class="text-gray-600">Real-time scoring based on punctuality, professionalism, and quality of service ensures consistent excellence.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-handshake text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-burgundy mb-2">Mutual Accountability</h3>
+                                <p class="text-gray-600">Both clients and providers maintain reliability scores, creating a respectful and professional community.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-burgundy mb-4">
+                    What London's Community Says
+                </h2>
+                <p class="text-xl text-gray-600">Early feedback from our beta testing in London</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Finally, a reliable way to find quality beauty services in London. The reliability scoring gives me confidence in every booking."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-burgundy">Sarah M.</div>
+                            <div class="text-sm text-gray-500">Kensington</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"As a stylist, Patterned has helped me connect with serious clients. The platform's reliability system works both ways."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-burgundy">James R.</div>
+                            <div class="text-sm text-gray-500">Hair Stylist, Shoreditch</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"The convenience of booking wellness services near me in London is incredible. Can't wait for the full launch!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                        <div>
+                            <div class="font-semibold text-burgundy">Emma L.</div>
+                            <div class="text-sm text-gray-500">Camden</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Form -->
+    <section id="waitlist" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-burgundy mb-4">
+                    Join the London Waitlist
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Be among the first to experience Patterned when we launch in London. 
+                    Early access begins in Spring 2024.
+                </p>
+            </div>
+            
+            <div class="floating-form max-w-2xl mx-auto p-8 rounded-2xl shadow-xl border border-gray-100">
+                <form id="waitlistForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors"
+                                   placeholder="Enter your first name">
+                            <div class="error-message hidden text-red-500 text-sm mt-1" id="firstNameError"></div>
+                        </div>
+                        
+                        <div>
+                            <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors"
+                                   placeholder="Enter your last name">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors"
+                               placeholder="your.email@example.com">
+                        <div class="error-message hidden text-red-500 text-sm mt-1" id="emailError"></div>
+                    </div>
+                    
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone" 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors"
+                               placeholder="+44 7xxx xxx xxx">
+                    </div>
+                    
+                    <div>
+                        <label for="location" class="block text-sm font-medium text-gray-700 mb-2">London Area</label>
+                        <select id="location" name="location" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors">
+                            <option value="">Select your area (optional)</option>
+                            <option value="central">Central London (Zone 1)</option>
+                            <option value="inner">Inner London (Zone 2)</option>
+                            <option value="north">North London</option>
+                            <option value="south">South London</option>
+                            <option value="east">East London</option>
+                            <option value="west">West London</option>
+                            <option value="outer">Outer London</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-3">Interested Services (Select all that apply)</label>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="hair" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Hair Styling</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="barber" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Barbering</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="skincare" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Skincare</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="nails" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Nail Care</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="wellness" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Wellness & Spa</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="services[]" value="makeup" class="rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                                <span class="ml-2 text-sm">Makeup</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <input type="checkbox" id="newsletter" name="newsletter" checked 
+                               class="mt-1 rounded border-gray-300 text-burgundy focus:ring-burgundy">
+                        <label for="newsletter" class="ml-3 text-sm text-gray-600">
+                            I'd like to receive updates about Patterned's London launch and early access opportunities
+                        </label>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full bg-burgundy text-white py-4 px-6 rounded-xl font-semibold hover:bg-burgundy-light transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed"
+                            id="submitBtn">
+                        <span id="submitText">
+                            <i class="fas fa-bell mr-2"></i>
+                            Join the London Waitlist
+                        </span>
+                        <span id="loadingText" class="hidden">
+                            <i class="fas fa-spinner fa-spin mr-2"></i>
+                            Adding you to the list...
+                        </span>
+                    </button>
+                    
+                    <p class="text-xs text-gray-500 text-center">
+                        By joining, you agree to receive communications about Patterned's launch. 
+                        You can unsubscribe at any time.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full text-center transform scale-95">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-check text-green-600 text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-burgundy mb-4">Welcome to the London Waitlist!</h3>
+            <p class="text-gray-600 mb-6">
+                You're now <span id="positionText" class="font-semibold text-burgundy">#2,848</span> on our London waitlist. 
+                We'll notify you as soon as early access begins in your area.
+            </p>
+            <button onclick="closeModal()" class="w-full bg-burgundy text-white py-3 px-6 rounded-xl font-semibold hover:bg-burgundy-light transition-colors">
+                Perfect! Thanks
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-burgundy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                            <i class="fas fa-check text-burgundy text-lg"></i>
+                        </div>
+                        <span class="text-2xl font-bold">Patterned</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Revolutionizing how London connects with lifestyle service professionals. 
+                        Building trust through transparency and reliability.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">For Professionals</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-burgundy-light mt-12 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Patterned. All rights reserved. Coming soon to London.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Form validation and submission
+            document.getElementById('waitlistForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Clear previous errors
+                document.querySelectorAll('.error-message').forEach(el => el.classList.add('hidden'));
+                
+                // Validate form
+                let isValid = true;
+                const firstName = document.getElementById('firstName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                
+                if (!firstName) {
+                    showError('firstNameError', 'First name is required');
+                    isValid = false;
+                }
+                
+                if (!email) {
+                    showError('emailError', 'Email is required');
+                    isValid = false;
+                } else if (!isValidEmail(email)) {
+                    showError('emailError', 'Please enter a valid email address');
+                    isValid = false;
+                }
+                
+                if (isValid) {
+                    submitForm();
+                }
+            });
+            
+            function showError(elementId, message) {
+                const errorElement = document.getElementById(elementId);
+                errorElement.textContent = message;
+                errorElement.classList.remove('hidden');
+            }
+            
+            function isValidEmail(email) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(email);
+            }
+            
+            function submitForm() {
+                const submitBtn = document.getElementById('submitBtn');
+                const submitText = document.getElementById('submitText');
+                const loadingText = document.getElementById('loadingText');
+                
+                // Show loading state
+                submitBtn.disabled = true;
+                submitText.classList.add('hidden');
+                loadingText.classList.remove('hidden');
+                
+                // Simulate API call
+                setTimeout(() => {
+                    // Reset button state
+                    submitBtn.disabled = false;
+                    submitText.classList.remove('hidden');
+                    loadingText.classList.add('hidden');
+                    
+                    // Update counter and show success modal
+                    incrementCounter();
+                    showSuccessModal();
+                }, 2000);
+                
+                // TODO: Implement actual form submission to backend API
+                // const formData = new FormData(document.getElementById('waitlistForm'));
+                // fetch('/api/waitlist', { method: 'POST', body: formData })
+            }
+            
+            function incrementCounter() {
+                const counter = document.querySelector('[data-counter]');
+                if (counter) {
+                    let currentCount = parseInt(counter.textContent.replace(',', ''));
+                    currentCount++;
+                    counter.textContent = currentCount.toLocaleString();
+                    
+                    // Update position in modal
+                    document.getElementById('positionText').textContent = `#${currentCount.toLocaleString()}`;
+                }
+            }
+            
+            // Smooth scrolling
+            window.scrollToWaitlist = function() {
+                document.getElementById('waitlist').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            };
+            
+            // Modal functions
+            window.showSuccessModal = function() {
+                document.getElementById('successModal').classList.remove('hidden');
+                setTimeout(() => {
+                    document.querySelector('#successModal > div').classList.remove('scale-95');
+                    document.querySelector('#successModal > div').classList.add('scale-100');
+                }, 10);
+            };
+            
+            window.closeModal = function() {
+                document.querySelector('#successModal > div').classList.remove('scale-100');
+                document.querySelector('#successModal > div').classList.add('scale-95');
+                setTimeout(() => {
+                    document.getElementById('successModal').classList.add('hidden');
+                }, 300);
+            };
+            
+            // Close modal on background click
+            document.getElementById('successModal').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeModal();
+                }
+            });
+            
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Add scroll effect to navbar
+            window.addEventListener('scroll', function() {
+                const nav = document.querySelector('nav');
+                if (window.scrollY > 100) {
+                    nav.classList.add('bg-white/95');
+                    nav.classList.remove('bg-white/90');
+                } else {
+                    nav.classList.add('bg-white/90');
+                    nav.classList.remove('bg-white/95');
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
